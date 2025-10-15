@@ -1,0 +1,110 @@
+ body {
+    margin: 0;
+    height: 100vh;
+    background: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+  }
+
+  .dot {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    opacity: 0.8;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+
+  /* Colori pastello giocosi */
+  .dot:nth-child(1) {
+    background: #ff6b6b;
+    top: 20px;
+    left: 50px;
+    animation-name: bounce1;
+    animation-duration: 3s;
+  }
+  .dot:nth-child(2) {
+    background: #feca57;
+    top: 120px;
+    left: 200px;
+    animation-name: bounce2;
+    animation-duration: 4s;
+  }
+  .dot:nth-child(3) {
+    background: #54a0ff;
+    top: 220px;
+    left: 100px;
+    animation-name: bounce3;
+    animation-duration: 3.5s;
+  }
+  .dot:nth-child(4) {
+    background: #00d2d3;
+    top: 80px;
+    left: 180px;
+    animation-name: bounce4;
+    animation-duration: 5s;
+  }
+  .dot:nth-child(5) {
+    background: #eece8b;
+    top: 50px;
+    left: 50px;
+    animation-name: bounce5;
+    animation-duration: 4.5s;
+  }
+
+  .dot:nth-child(6) {
+    background: #1C2B09;
+    top: 50px;
+    left: 50px;
+    animation-name: bounce6;
+    animation-duration: 4.5s;
+  }
+ .dot:nth-child(7) {
+    background: #1C2B09;
+    top: 50px;
+    left: 50px;
+    animation-name: bounce7;
+    animation-duration: 4.5s;
+  }
+
+
+  /* Animazioni di rimbalzo / danza */
+  @keyframes bounce1 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+    50% { transform: translateY(-20px) translateX(10px) scale(10); }
+  }
+  @keyframes bounce2 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+    50% { transform: translateY(-15px) translateX(-15px) scale(10); }
+  }
+  @keyframes bounce3 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(2); }
+    50% { transform: translateY(-25px) translateX(5px) scale(5); }
+  }
+  @keyframes bounce4 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(3); }
+    50% { transform: translateY(10vh) translateX(-10vh) scale(2); }
+  }
+    @keyframes bounce5 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(3); }
+    50% { transform: translateY(10vh) translateX(10vh) scale(4); }
+  }
+      @keyframes bounce6 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(3); }
+    50% { transform: translateY(-10vh) translateX(-10vh) scale(4); }
+  }
+    @keyframes bounce7 {
+    0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+    50% { transform: translateY(-15px) translateX(-15px) scale(10); }
+  }

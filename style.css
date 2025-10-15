@@ -1,0 +1,89 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+body{
+    height: 100vh;
+    background-color: antiquewhite;
+    display: flex;
+    column-gap: 3px;
+    align-items: flex-end;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    flex-grow: 1;
+    animation-name: translate;
+
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    display: flex;
+    align-items: flex-end;
+
+}
+
+.box:hover{
+    animation-play-state: running;
+}
+
+@keyframes translate{
+    from{
+        
+        /* transform: translate(0vh, 0vh); */
+        background-color: blue;
+        transform: scale(1);
+    }
+    to{
+        
+        transform: translate(0vh, calc(-100vh + 100px)) scale(0.1);
+        background-color: red;
+  
+    }
+    
+}
+/* @keyframes scale{
+    from{
+        transform: scale(1);
+        background-color: blue;
+    }
+    to{
+        transform: scale(0.1);
+        background-color: red;
+    }
+} */
+
+.delay-1{
+    animation-delay: 1s;
+}
+.delay-2{
+    animation-delay: 2s;
+}
+.delay-3{
+    animation-delay: 3s;
+}
+.delay-4{
+    animation-delay: 4s;
+}
+.delay-5{
+    animation-delay: 5s;
+}
+.delay-6{
+    animation-delay: 6s;
+}
+.delay-7{
+    animation-delay: 7s;
+}
+.delay-8{
+    animation-delay: 8s;
+}
+.delay-9{
+    animation-delay: 9s;
+}
+.delay-10{
+    animation-delay: 10s;
+}
